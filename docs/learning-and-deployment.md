@@ -49,3 +49,16 @@ Cloud deployment requires provisioned accounts, credentials and billing where
 applicable. The local demo uses SQLite and a local vector store. Local interview
 scores are simple heuristics without an LLM configured. The browser timer is
 informational and does not enforce a time limit.
+# Vercel demo deployment
+
+The Vite frontend and FastAPI backend can be imported as separate Vercel projects,
+with root directories `frontend` and `backend` respectively. Set `VITE_API_URL`
+to the backend's HTTPS URL followed by `/api`, and `VITE_WS_URL` to its WSS URL
+followed by `/api`. Set `FRONTEND_ORIGIN` on the API to the frontend origin.
+
+The Vercel entrypoint defaults to an ephemeral SQLite database and temporary
+files for demonstrations. Data and sessions may reset or differ between function
+instances. For a persistent deployment, configure a managed MySQL database,
+Pinecone, an OpenAI key and a stable `JWT_SECRET_KEY` through the hosting
+provider's environment settings. Configure persistent object storage before
+relying on uploaded files. Do not commit environment files or credentials.
