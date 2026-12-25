@@ -1,0 +1,31 @@
+Technical Interview Question Bank
+
+Data Structures
+1. Explain the difference between arrays and linked lists.
+2. When would you choose a stack over a queue?
+3. Explain BFS and DFS with one use case each.
+4. What is a heap and where is it used?
+
+Operating Systems
+1. What is the difference between a process and a thread?
+2. Explain deadlock and its four necessary conditions.
+3. Compare preemptive and non-preemptive scheduling.
+4. What is paging and why is it used?
+
+Database Management
+1. Explain normalization with an example.
+2. What are ACID properties?
+3. Difference between primary key, foreign key, and unique key.
+4. Why do indexes improve SELECT queries?
+
+Computer Networks
+1. Compare TCP and UDP.
+2. What happens when you enter a URL in a browser?
+3. Explain DNS.
+4. What is the difference between HTTP and HTTPS?
+
+HR Interview
+1. Tell me about yourself.
+2. Describe your final year project.
+3. What is your biggest strength?
+4. Tell me about a time you handled conflict in a team.

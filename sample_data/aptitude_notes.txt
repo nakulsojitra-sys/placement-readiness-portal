@@ -1,0 +1,16 @@
+Aptitude Preparation Notes
+
+Percentages
+Percentage means per hundred. If a value increases from 80 to 100, the percentage increase is ((100 - 80) / 80) * 100 = 25 percent. In placement exams, convert fractions to percentages quickly: 1/2 = 50 percent, 1/4 = 25 percent, 1/5 = 20 percent, and 1/8 = 12.5 percent.
+
+Ratio and Proportion
+A ratio compares two quantities. If A:B is 2:3 and the total is 50, then A is 20 and B is 30. Direct proportion means both quantities increase together. Inverse proportion means one quantity increases as the other decreases.
+
+Time and Work
+If A completes work in 10 days, A's one-day work is 1/10. If B completes work in 15 days, B's one-day work is 1/15. Together they complete 1/10 + 1/15 = 1/6 of the work per day, so they finish in 6 days.
+
+Speed and Distance
+Speed = Distance / Time. Convert units carefully. To convert km/hr to m/s, multiply by 5/18. To convert m/s to km/hr, multiply by 18/5.
+
+Probability
+Probability = favorable outcomes / total outcomes. For a fair die, the probability of getting an even number is 3/6 = 1/2. For independent events, multiply probabilities.

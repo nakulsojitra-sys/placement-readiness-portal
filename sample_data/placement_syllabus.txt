@@ -1,0 +1,21 @@
+Placement Readiness Syllabus
+
+Module 1: Data Structures
+Arrays store contiguous elements and support O(1) index access. Linked lists store nodes connected by pointers and support efficient insertion when the node reference is known. Stacks follow LIFO and are used for expression evaluation, recursion, undo operations, and browser history. Queues follow FIFO and are used in scheduling, buffering, and breadth-first search.
+
+Trees represent hierarchical relationships. A binary search tree keeps left values smaller and right values larger than the root, which supports efficient search when balanced. Heaps support priority queues. Graphs model networks of vertices and edges. BFS explores level by level and is useful for shortest paths in unweighted graphs. DFS explores deeply and is useful for cycle detection and topological ordering.
+
+Module 2: Algorithms
+Time complexity estimates how runtime grows with input size. Binary search works on sorted arrays and runs in O(log n). Merge sort divides the input, sorts each half, and merges in O(n log n). Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing previous results.
+
+Module 3: Operating Systems
+A process is a program in execution with its own address space. A thread is a lightweight unit within a process that shares memory with other threads. Deadlock occurs when processes wait forever for resources. The four necessary conditions are mutual exclusion, hold and wait, no preemption, and circular wait. CPU scheduling decides which process runs next; common algorithms include FCFS, SJF, Round Robin, and Priority Scheduling.
+
+Module 4: Database Management
+SQL is used to query relational databases. Normalization organizes data to reduce redundancy and update anomalies. First normal form removes repeating groups. Second normal form removes partial dependency. Third normal form removes transitive dependency. ACID properties are Atomicity, Consistency, Isolation, and Durability. Indexes speed up reads but add overhead to writes.
+
+Module 5: Computer Networks
+The OSI model has seven layers: physical, data link, network, transport, session, presentation, and application. TCP is connection-oriented and provides reliable ordered delivery. UDP is connectionless and faster but does not guarantee delivery. DNS converts domain names to IP addresses. HTTP is an application layer protocol used by web applications.
+
+Module 6: Aptitude
+Percentages, ratios, time and work, speed and distance, probability, and logical reasoning are common placement aptitude areas. In time and work problems, convert each worker's rate into work per day and combine rates. For profit and loss, profit percentage is calculated on cost price.

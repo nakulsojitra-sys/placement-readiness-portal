@@ -1,0 +1,25 @@
+"""Additional original questions for technical and behavioral practice."""
+
+EXTRA_QUESTIONS = [
+    ("Data Structures", "What is a linked list node commonly stored with?", ["A pointer to the next node", "A sorted array", "A hash function only", "A CPU quantum"], 0, "A singly linked node stores a value and a reference to its successor."),
+    ("Data Structures", "What does a min-heap expose at its root?", ["The maximum", "The minimum", "The median", "The most recent value"], 1, "The heap property places the minimum at the root."),
+    ("Data Structures", "What can happen when two keys hash to the same bucket?", ["A collision", "A syntax error", "A tree rotation", "A deadlock"], 0, "A collision requires a strategy such as chaining or probing."),
+    ("Algorithms", "What is the worst-case time of linear search?", ["O(1)", "O(log n)", "O(n)", "O(n²)"], 2, "The search may inspect every element."),
+    ("Algorithms", "Which property supports a greedy choice?", ["Every input is sorted", "A locally optimal choice can lead to a global optimum", "All subproblems overlap", "The answer is unique"], 1, "A valid greedy strategy requires a proof that its local choices are sufficient."),
+    ("Algorithms", "What does a base case do in recursion?", ["Stops recursive calls", "Sorts every input", "Allocates a queue", "Always returns zero"], 0, "A base case terminates recursion for a sufficiently small input."),
+    ("Database Management", "What does a foreign key reference?", ["A candidate key in a related table", "A query plan", "A transaction log only", "A row count"], 0, "A foreign key can enforce referential integrity between tables."),
+    ("Database Management", "When does WHERE filter rows?", ["Before grouping", "After HAVING", "After sorting only", "After returning results"], 0, "WHERE filters input rows before grouping and aggregation."),
+    ("Database Management", "What is a common cost of an index?", ["Extra write and storage overhead", "Every read becomes slower", "Loss of all constraints", "No transactions"], 0, "Indexes require storage and maintenance when data changes."),
+    ("Operating Systems", "What is a page frame?", ["A fixed-size physical memory block", "A process stack", "A CPU instruction", "A file extension"], 0, "Physical memory is divided into frames that can hold pages."),
+    ("Operating Systems", "What does a semaphore coordinate?", ["Access to shared resources", "DNS resolution", "SQL grouping", "Tree traversal"], 0, "Semaphore operations coordinate access among concurrent tasks."),
+    ("Operating Systems", "What does preemption allow a scheduler to do?", ["Interrupt a running task", "Remove all memory limits", "Eliminate every deadlock", "Run only one process"], 0, "A preemptive scheduler can take the CPU from a running task."),
+    ("Computer Networks", "What does a TCP acknowledgement indicate?", ["Received byte sequence position", "A DNS address", "A physical cable type", "An HTTP method"], 0, "Acknowledgements communicate the next byte sequence expected."),
+    ("Computer Networks", "Which record commonly maps a name to an IPv4 address?", ["AAAA", "A", "MX", "TXT"], 1, "An A record contains an IPv4 address."),
+    ("Computer Networks", "Which layer provides end-to-end transport services?", ["Physical", "Data link", "Transport", "Presentation"], 2, "The transport layer supports communication between application endpoints."),
+    ("Object Oriented Programming", "What is method overriding?", ["A subclass supplies a new implementation of an inherited method", "A method returns no value", "A class has no fields", "A loop runs twice"], 0, "An overriding method provides specialized behavior in a derived class."),
+    ("Object Oriented Programming", "What does an interface primarily describe?", ["A contract for behavior", "The location of memory", "A database row", "A sorting algorithm"], 0, "An interface defines operations an implementation provides."),
+    ("Object Oriented Programming", "What does composition express?", ["A has-a relationship", "Only an is-a relationship", "A network route", "A SQL join"], 0, "Composition builds an object using other objects as parts."),
+    ("HR Interview", "Which part of STAR explains the outcome?", ["Situation", "Task", "Action", "Result"], 3, "The result describes what changed and what you learned."),
+    ("HR Interview", "How should you explain your contribution to a team project?", ["Describe your actions and their impact", "Claim every team member's work", "List only the project name", "Avoid discussing decisions"], 0, "Specific individual actions help interviewers understand your contribution."),
+    ("HR Interview", "What is a useful way to discuss conflicting deadlines?", ["Explain priorities and communicate trade-offs", "Promise everything immediately", "Hide delays", "Avoid asking for context"], 0, "Clear priorities and early communication help manage expectations."),
+]
